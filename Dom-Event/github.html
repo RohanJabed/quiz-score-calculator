@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="delete-text" type="text" placeholder="Input Delete" required>
+    <button id="button" disabled>Delete</button>
+    <script>
+     document.getElementById("delete-text")
+     .addEventListener('keyup',function(event){
+        const text=event.target.value;
+        const btn=document.getElementById("button");
+        if(text=="delete"){
+          btn.removeAttribute("disabled");
+        }
+        else{
+            btn.setAttribute("disabled",true);
+        }
+     })
+    </script>
+</body>
+</html>
